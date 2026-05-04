@@ -1,4 +1,7 @@
+#ifndef LINK_HPP
+#define LINK_HPP
 #include <string>
+
 
 class Link {
   private:
@@ -12,4 +15,5 @@ class Link {
     std::string get_material() {
       return this->material;
     }
-}
+};
+#endif
